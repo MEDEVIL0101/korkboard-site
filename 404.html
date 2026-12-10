@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>KorkBoard</title>
+<meta name="robots" content="noindex">
+<script>
+  // Share addresses (/p/<app>, /c/<invite>, /s/<score>) go into the app; anything else to Discover.
+  // The share server answers these first when it's running; this is the fallback.
+  (function () {
+    var m = /^\/(p|c|s)\/([A-Za-z0-9_-]{1,80})\/?$/.exec(location.pathname);
+    var to = !m ? "#/" : m[1] === "s" ? "#/" : "#/" + m[1] + "/" + m[2];
+    location.replace("/" + location.search + to);
+  })();
+</script>
