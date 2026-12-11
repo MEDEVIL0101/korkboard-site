@@ -12,7 +12,7 @@ self.addEventListener("push", (e) => {
     : Promise.resolve();
   e.waitUntil(Promise.all([
     self.registration.showNotification(d.title || "KorkBoard", {
-      body: d.body || "", icon: base + "icons/icon-192.png", badge: base + "icons/icon-192.png",
+      body: d.body || "", icon: base + "icons/icon-192.png?v=k3", badge: base + "icons/icon-192.png?v=k3",
       tag: d.tag, renotify: !!d.tag, data: { url: base + (d.url || "") },
     }),
     badge,
