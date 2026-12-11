@@ -6,9 +6,9 @@
   // Share addresses (/p/<app>, /c/<invite>, /s/<score>) go into the app; anything else to Discover.
   // The share server answers these first when it's running; this is the fallback.
   (function () {
-    var m = /^\/(p|c|s)\/([A-Za-z0-9_-]{1,80})\/?$/.exec(location.pathname);
+    var m = /^\/(p|a|c|s)\/([A-Za-z0-9_-]{1,80})(\/present)?\/?$/.exec(location.pathname);
     var at = /^\/@([A-Za-z0-9]{2,40})\/?$/.exec(location.pathname);
-    var to = at ? "#/@" + at[1] : !m ? "#/" : m[1] === "s" ? "#/" : "#/" + m[1] + "/" + m[2];
+    var to = at ? "#/@" + at[1] : !m ? "#/" : m[1] === "s" ? "#/" : "#/" + m[1] + "/" + m[2] + (m[3] || "");
     location.replace("/" + location.search + to);
   })();
 </script>
