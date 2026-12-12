@@ -1,0 +1,9 @@
+Contact: mailto:harvey@korkboard.io
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://korkboard.io/.well-known/security.txt
+Policy: https://korkboard.io/.well-known/security.txt
+
+# KorkBoard welcomes reports of security problems. Please email the details and how to reproduce
+# them, give us a reasonable time to fix them before telling anyone, and don't access other
+# people's data, disrupt the service, or test against accounts that aren't yours.
